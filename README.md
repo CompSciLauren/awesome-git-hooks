@@ -114,6 +114,8 @@ Note: The icon next to each script signifies what language it is written in.
 
 - [pre-commit](https://github.com/pre-commit/pre-commit) - A framework for managing and maintaining multi-language pre-commit hooks.
 
+- [Soloknuckle](https://github.com/z99wE/soloknuckle) - Zero-config CLI and MCP server for production hygiene checks (secrets, forbidden patterns, lint/typecheck/tests, a11y) that runs in git hooks and CI.
+
 ## Written Guides
 
 - [Git hooks documentation at git-scm.com](https://git-scm.com/docs/githooks)
