@@ -119,6 +119,8 @@ Note: The icon next to each script signifies what language it is written in.
 
 - [safeclone](https://github.com/hamarshehmhmd/safeclone) - Finds and quarantines Git hooks and dangerous `.git/config` entries (such as `core.fsmonitor` and filter drivers) shipped inside untrusted repos and zipped take-home assignments, before you run any git command.
 
+- [release-scope](https://github.com/lsszz2100/release-scope) - Pre-publish check for Git that can install its own `pre-commit` hook (`--install-hook`): blocks a commit when the staged snapshot contains credentials or personal data, without ever printing the matched value. Also scans a commit range (`--range A..B`) or every tracked file (`--all`) before a repository goes public.
+
 ## Written Guides
 
 - [Git hooks documentation at git-scm.com](https://git-scm.com/docs/githooks)
