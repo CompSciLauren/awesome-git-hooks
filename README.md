@@ -119,6 +119,8 @@ Note: The icon next to each script signifies what language it is written in.
 
 - [safeclone](https://github.com/hamarshehmhmd/safeclone) - Finds and quarantines Git hooks and dangerous `.git/config` entries (such as `core.fsmonitor` and filter drivers) shipped inside untrusted repos and zipped take-home assignments, before you run any git command.
 
+- [factwarden](https://github.com/OmegaKavya/factwarden) - Checks that versions, counts and other facts repeated in your files still match their source, as a pre-commit hook.
+
 ## Written Guides
 
 - [Git hooks documentation at git-scm.com](https://git-scm.com/docs/githooks)
