@@ -119,6 +119,8 @@ Note: The icon next to each script signifies what language it is written in.
 
 - [safeclone](https://github.com/hamarshehmhmd/safeclone) - Finds and quarantines Git hooks and dangerous `.git/config` entries (such as `core.fsmonitor` and filter drivers) shipped inside untrusted repos and zipped take-home assignments, before you run any git command.
 
+- [Make No Deployment Mistakes](https://github.com/magestican/make-no-deployment-mistakes) - A pre-push hook that first runs the few tests that broke lately in the repo, and stops the push if one is still red.
+
 ## Written Guides
 
 - [Git hooks documentation at git-scm.com](https://git-scm.com/docs/githooks)
