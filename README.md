@@ -121,6 +121,8 @@ Note: The icon next to each script signifies what language it is written in.
 
 - [safeclone](https://github.com/hamarshehmhmd/safeclone) - Finds and quarantines Git hooks and dangerous `.git/config` entries (such as `core.fsmonitor` and filter drivers) shipped inside untrusted repos and zipped take-home assignments, before you run any git command.
 
+- [prek-lint](https://github.com/vovanmix-oss/prek-lint) - Zero-dependency supply-chain and OPSEC linter for `.pre-commit-config.yaml` and `prek.toml` with pre-commit hook, GitHub Action, and SARIF 2.1.0 output.
+
 ## Written Guides
 
 - [Git hooks documentation at git-scm.com](https://git-scm.com/docs/githooks)
