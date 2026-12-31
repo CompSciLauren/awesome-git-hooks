@@ -14,7 +14,10 @@ from_hash=$1
 to_hash=$2
 checkout_type=$3
 branch_name=$(git rev-parse --abbrev-ref HEAD)
-from_branch_name=$(git name-rev --name-only $from_hash)
+# Use the previously checked-out branch from the reflog. name-rev can name the
+# commit after the new branch itself (ties are broken by sorted ref name, so
+# "15-styleborder" sorts before "master"), which wrongly skips the alert.
+from_branch_name=$(git rev-parse --abbrev-ref "@{-1}" 2>/dev/null)
 
 light_red='\033[1;31m'
 no_color='\033[0m'
@@ -35,7 +38,7 @@ then
     exit 0 ; # Not checking out a new branch
 fi
 
-if [ $branch_name == $from_branch_name ]
+if [ "$branch_name" == "$from_branch_name" ]
 then
     exit 0 ; # Not checking out a new branch
 fi
