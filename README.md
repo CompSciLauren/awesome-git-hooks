@@ -119,6 +119,8 @@ Note: The icon next to each script signifies what language it is written in.
 
 - [safeclone](https://github.com/hamarshehmhmd/safeclone) - Finds and quarantines Git hooks and dangerous `.git/config` entries (such as `core.fsmonitor` and filter drivers) shipped inside untrusted repos and zipped take-home assignments, before you run any git command.
 
+- [PathReef](https://github.com/p1z2h3H/pathreef) - Checks the full Git index in a pre-commit hook for filename collisions and names that can break checkout on Windows or macOS.
+
 ## Written Guides
 
 - [Git hooks documentation at git-scm.com](https://git-scm.com/docs/githooks)
